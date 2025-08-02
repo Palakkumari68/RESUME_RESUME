@@ -1,0 +1,61 @@
+.head{
+  display: inline-block;
+  background-color:#b5a1a2; 
+}
+.subhead{
+  font-size: 15px;
+  line-height: 1.5rem;
+  padding:3px;
+  margin:0px;
+}
+.split-container{
+  display:flex;
+  height: 100vh;;
+}
+.left-half{
+  width: 50%;
+  background-color:#b5a1a2;  
+  border-right: 2px transparent;
+  padding:20px;
+}
+.res{
+  width: 80%;              /* Adjust width as needed */
+  margin-left: auto;       /* Push to the right */
+  margin-right: 0;
+  text-align: justify;
+}
+#name{
+  font-size: 80px;
+  margin-top: 10px;
+  text-align:center;
+}
+#skills{
+ position: absolute;
+ left:0;
+ line-height:1.2;
+}
+.icon{
+  display:block;
+  height: 30px;
+  width:20px;
+  margin-top:15px;
+}
+.details{
+  display:block;
+  position: absolute;
+  top: 48%;
+  left: 80px; 
+}
+.icon {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px; 
+  margin-bottom: 10px; 
+}
+.icon span{
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  color: blue;
+  white-space: nowrap;
+}
