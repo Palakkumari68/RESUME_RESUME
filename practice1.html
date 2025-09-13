@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Character Counter for Textarea</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    .counter-box {
+      border: 1px solid black;
+      padding: 15px;
+      margin-bottom: 20px;
+      width: 500px;
+    }
+    textarea {
+      width: 100%;
+      height: 100px;
+      margin-top: 10px;
+      margin-bottom: 10px;
+      font-size: 16px;
+      padding: 10px;
+    }
+    .counter {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="counter-box">
+    <h3>Live Character Counter</h3>
+    <textarea id="text1" placeholder="Start typing..."></textarea>
+    <p>Characters: <span id="count1" class="counter">0</span></p>
+  </div>
+
+  <div class="counter-box">
+    <h3>Live Character Counter</h3>
+    <textarea id="text2" placeholder="Start typing...">Hello from ByteXL</textarea>
+    <p>Characters: <span id="count2" class="counter">0</span></p>
+  </div>
+
+  <script>
+    function updateCount(textareaId, countId) {
+      const textarea = document.getElementById(textareaId);
+      const counter = document.getElementById(countId);
+
+      function countChars() {
+        counter.textContent = textarea.value.length;
+      }
+
+      // Initial count
+      countChars();
+
+      // Update on typing
+      textarea.addEventListener('input', countChars);
+    }
+
+    updateCount("text1", "count1");
+    updateCount("text2", "count2");
+  </script>
+
+</body>
+</html>
+
