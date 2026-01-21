@@ -1,0 +1,120 @@
+*{
+    margin:0;
+    padding:0;
+    font-family:'Times New Roman', Times, serif
+}
+.container5{
+    width: 50%;
+    border: 2px solid rgb(201, 197, 197);
+    padding-bottom: 20px;
+    margin-left:370px;
+    margin-bottom:20px;
+    background-color:white;
+     box-shadow:
+        0 0 20px rgba(255,255,255,0.9),
+        0 0 40px rgba(255,255,255,0.7),
+        0 0 80px rgba(255,255,255,0.5);
+    
+}
+.top5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+    line-height: 1.5;
+}
+.top5 #name{
+    font-size: 25px;
+    font-weight: 550;
+}
+.top5 #place{
+    font-size: 15px;
+    color:rgb(42, 41, 41);
+}
+.subpart{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    color:rgb(42, 41, 41);
+    font-size: 15px;
+}
+/* education */
+.common{
+    font-size: 18px;
+    font-weight: 550;
+    margin-left: 10px;
+}
+
+
+/* education */
+/* college */
+.headersame{
+    margin: 10px;
+}
+.institute{
+    display: flex;
+    justify-content: space-between;
+}
+.institutename p:first-child{
+    font-size: 18px;
+    font-weight:548;
+}
+.institutedescription p ,.institutename p:nth-child(2){
+    font-size: 15px;
+    color: #2c2c2c;
+}
+
+/* tech */
+.similar{
+    margin-left:20px;
+    line-height: 1.3;
+}
+.tech li{
+    font-size: 15px;
+    color: #2c2c2c;
+}
+.tech li span{
+   font-size: 18px;
+    font-weight:548;
+}
+/* project */
+.project1 ,.project2{
+     display: flex;
+     justify-content: space-between;
+}
+.year p{
+    margin-right: 20px;
+    font-size:10px;
+}
+.project1 p,.project2 p{
+    font-size: 18px;
+    font-weight:546;
+}
+.project1 ul li,.project2 ul li{
+ font-size: 15px;
+color: #2c2c2c;
+}
+.project{
+    line-height: 1.6;
+}
+/* activity */
+.activityone,.activitytwo{
+     display: flex;
+     justify-content: space-between;
+      line-height: 1.6;
+}
+.activityone div p,.activitytwo div p{
+    font-size: 18px;
+    font-weight:546;
+}
+.activityone ul li ,.activitytwo ul li{
+font-size: 15px;
+color: #2c2c2c;
+}
+
+.achievements{
+font-size: 15px;
+color: #2c2c2c;  
+ line-height: 1.6;
+}

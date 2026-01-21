@@ -1,0 +1,59 @@
+.screen{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #00ffb3, #19557d);
+    width: 30%;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+.topmost{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:30px;
+    margin-top: 40px;
+}
+#searchbar input{
+    border-radius: 40px;
+    border: 2px solid transparent;
+    padding: 25px;
+    color: gray;
+    text-align: left;
+    font-weight:600;
+    height:8px;
+    width:250px;
+    
+}
+#searchbutton button{
+    background-color:transparent;
+    border-radius: 100px;
+    background-color: white;
+    border: 2px solid transparent;
+}
+#searchbutton button :hover{
+    cursor: pointer;
+}
+
+.mid-section h1{
+    margin-left: 55px;
+    color:beige;
+}
+
+.last-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:120px;
+}
+.last-section h2{
+    color: white;
+}
+.humidity{
+   margin-left:5px
+}
+.humidity h2{
+    color:white;
+}
+

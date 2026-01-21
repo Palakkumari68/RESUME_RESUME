@@ -1,0 +1,55 @@
+body{
+  margin: 0;
+  padding: 0;
+ background: linear-gradient(to right, #9b71f4, #ffffff);
+}
+
+.container{
+font-family:Arial, Helvetica, sans-serif;
+margin-top: 200px;
+margin-left: 300px;
+}
+
+.calculator h1{
+    font-size: 60px;
+    color: yellow;
+    text-shadow: 2px 2px 4px black;
+}
+.box{
+    width: 800px;
+    height: 100px;
+    background-color: transparent;
+    border-radius: 5px;
+    box-shadow:2px 2px 4px black; 
+    display: flex;
+    justify-content: center;
+    gap:15px;
+}
+.box input{
+    width: 500px;
+    height: 50px;
+    border-radius: 5px;
+    border: transparent;
+    margin-top: 20px;
+}
+.box button{
+    width: 90px;
+    height: 50px;
+    border-radius: 5px;
+    border: transparent;
+    color: black;
+    font-size: 15px;
+    background-color: yellow;
+    margin-top: 20px;
+}
+.box button:hover{
+    background-color: black;
+    color: white;
+}
+.box input::-webkit-calendar-picker-indicator {
+    cursor: pointer;         
+    padding: 5px;            
+    filter: invert(1);        
+    background-color: yellow;  
+    border-radius: 5px;     
+}

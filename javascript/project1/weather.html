@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="weather.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="screen">
+        <div class="topmost">
+            <div id="searchbar">
+                <input type="text" placeholder="Enter your city name">
+            </div>
+            <div id="searchbutton">
+                <button><img src="images1/search.png" alt=""></button>
+            </div>
+            </div>
+
+            <div class="mid-section">
+                <img src="images1/clouds.png" alt="" class="icon">
+                <h1 id="temp"> 21°C</h1>
+                <h1 id="cityname">New York</h1>
+            </div>
+
+            <div class="last-section">
+                <div class="humidity">
+                 <img src="images1/humidity.png" alt="">
+                 <h2 id="humid">48%</h2>
+                 <h2>Humidity</h2>
+                </div>
+
+                <div class="windspeed">
+                    <img src="images1/wind.png" alt="">
+                    <h2 id="wind">10.29 Km/h</h2>
+                    <h2>wind Speed</h2>
+
+                </div>
+
+            </div>
+    </div>
+    <script>
+   const apiKey="489b50d5095390599c55bd3e5eb763d5";
+   const apiUrl="https://api.openweathermap.org/data/2.5/weather?units=metric&q=";
+
+   const searchbox=document.querySelector("#searchbar input");
+   const searchbtn=document.querySelector("#searchbutton button");
+   const weathericon=document.querySelector(".icon");
+
+   async function checkweather(city){
+    const response =await fetch(apiUrl+ city +`&appid=${apiKey}`);
+    var data = await response.json();
+     
+    console.log(data);
+
+    document.querySelector("#cityname").innerHTML=data.name;
+    document.querySelector("#temp").innerHTML=data.main.temp+ "°C";
+    document.querySelector("#humid").innerHTML=data.main.humidity+ "%";
+    document.querySelector("#wind").innerHTML=data.wind.speed+ " Km/h";
+
+    if(data.weather[0].main=="Clouds"){
+        weathericon.src="images1/clouds.png";
+    }
+    else if(data.weather[0].main=="Clear"){
+        weathericon.src="images1/clear.png";
+    }
+    else if(data.weather[0].main=="Drizzle"){
+        weathericon.src="images1/drizzle.png";
+    }
+   else if(data.weather[0].main=="Rain"){
+        weathericon.src="images1/rain.png";
+    }
+    else if(data.weather[0].main=="Mist"){
+        weathericon.src="images1/mist.png";
+    }
+
+   }
+   searchbtn.addEventListener("click", ()=>{
+     checkweather(searchbox.value);
+   })
+    </script>
+</body>
+</html>

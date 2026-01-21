@@ -1,0 +1,104 @@
+body{
+    margin:0px;
+    padding:0px;
+    background: linear-gradient(135deg, #3a7bd5, #6a11cb);
+}
+.container{
+     min-height: 100vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.todo{
+    width: 100%;
+    max-width: 540px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    transform: translateY(-200px); 
+}
+.top{
+    display: flex;
+}
+.top img{
+    width: 50px;
+    height:50px;
+}
+
+.midsection{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.midsection input{
+    width: 80%;
+    background-color: rgb(213, 212, 212);
+    border-radius: 15px;
+    font-size: 18px;
+    padding:15px;
+    border: 2px transparent;
+}
+.midsection button{
+   border-radius: 20px;
+   cursor:pointer;
+   color: white;
+   font-size: 18px;
+   background-color: red;
+   padding: 15px;
+   width: 100px;
+   border: transparent;
+}
+.task{
+    list-style-type: none;
+    font-size: 20px;
+    line-height: 30px;
+}
+.task li {
+    position: relative;    
+    margin-bottom: 10px;
+    cursor:pointer;
+}
+.task li::before{
+    content: '';
+    position: absolute;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    background-image: url(image2/unchecked.png);
+    background-size: cover;
+    top:5px;
+    margin-left: -28px;
+}
+.checked{
+    text-decoration: line-through;
+}
+.task li.checked::before {
+    background-image: url(image2/checked.png);
+}
+ul li span{
+    position: absolute;
+    font-size: 25px;
+    color: black;
+    right: 0;
+    cursor: pointer;
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    border-radius: 30px;
+}
+ul li span:hover{
+    background-color:rgb(168, 168, 168);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
